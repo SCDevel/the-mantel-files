@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "display_name": "Hytale Launcher",
+  "description": "The native Linux launcher for Hytale, with optional Node Editor shortcuts.",
+  "note": "A community-maintained package, not affiliated with or endorsed by Hypixel Studios Canada. The launcher itself is proprietary software; installing it means accepting the Hytale EULA.",
+  "warnings": [
+    "Hytale needs IPv6 and a synchronized system clock. Without them, signing in can fail.",
+    "The launcher updates itself from a copy in your home folder, so those updates don't go through pacman.",
+    "Removing the package keeps the launcher copy and your game data. Delete ~/.local/share/hytale-launcher and ~/.local/share/Hytale to free the space."
+  ],
+  "install_note": "Start it with \"hytale-launcher\". Add --editor to also open the Node Editor, or --onlyeditor for the editor alone (both need the game installed first).\n\nTo check clock sync: timedatectl status\n\nKDE Plasma, to hide the title bar: right-click it, More Actions, Configure Special Application Settings, add \"No titlebar and frame\", set Force and Yes, then Apply.",
+  "tags": ["game", "launcher", "proprietary"],
+  "links": [
+    { "label": "Hytale", "url": "https://hytale.com" },
+    { "label": "EULA", "url": "https://hytale.com/eula" },
+    { "label": "Terms of service", "url": "https://hytale.com/terms-of-service" },
+    { "label": "AUR page", "url": "https://aur.archlinux.org/packages/hytale-launcher-bin" }
+  ],
+  "icon": "src://com.hypixel.HytaleLauncher.png"
+}
