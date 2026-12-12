@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "display_name": "Android Studio",
+  "description": "Google's Android IDE (stable branch), unpacked from Google's tarball into /opt/android-studio with an android-studio command. It includes its own bundled Java runtime.",
+  "note": "Optional packages add emulator support (libgl, libbsd, libxkbfile), Wayland support (libxkbcommon), native debugging (ncurses5-compat-libs) and Vulkan acceleration (vulkan-icd-loader).",
+  "warnings": [
+    "Repackages Google's prebuilt binaries: nothing is built from source."
+  ],
+  "tags": [
+    "ide",
+    "android",
+    "development"
+  ],
+  "links": [
+    {
+      "label": "Android Studio",
+      "url": "https://developer.android.com/studio"
+    }
+  ]
+}

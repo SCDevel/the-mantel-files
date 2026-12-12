@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "display_name": "Brave",
+  "description": "The Brave web browser, repackaged from Brave's official release zip on GitHub. It blocks ads and trackers by default. It provides brave and brave-browser, and conflicts with the brave package.",
+  "warnings": [
+    "Installs the browser's chrome-sandbox helper with the setuid-root permission (mode 4755)."
+  ],
+  "install_note": "Put custom flags in ~/.config/brave-flags.conf, one per line. Empty lines and lines starting with # are ignored.",
+  "tags": [
+    "browser",
+    "privacy"
+  ],
+  "links": [
+    {
+      "label": "Brave",
+      "url": "https://brave.com"
+    }
+  ]
+}

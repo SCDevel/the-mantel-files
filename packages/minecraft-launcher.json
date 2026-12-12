@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "display_name": "Minecraft Launcher",
+  "description": "Mojang's official Minecraft Launcher for Linux. The package repackages Mojang's download and adds a wrapper script and a desktop entry.",
+  "note": "Before every launch, the wrapper script deletes ~/.minecraft/webcache2/CEF_VERSION and then starts the launcher.",
+  "warnings": [
+    "The launcher is downloaded from an unversioned Mojang URL, so its checksum stops matching whenever Mojang publishes a new build. The build fails until the package is updated.",
+    "Proprietary software."
+  ],
+  "install_note": "Optional packages: flite (narrator), orca (screen reader) and org.freedesktop.secrets (to stay signed in).",
+  "tags": [
+    "game",
+    "launcher",
+    "proprietary"
+  ],
+  "links": [
+    {
+      "label": "Minecraft",
+      "url": "https://www.minecraft.net"
+    }
+  ]
+}

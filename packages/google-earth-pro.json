@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "display_name": "Google Earth Pro",
+  "description": "Google's 3D globe for exploring terrain, streets and buildings, unpacked from Google's own .deb into /opt/google/earth/pro. It provides google-earth.",
+  "note": "Proprietary Google software.",
+  "warnings": [
+    "Four legal pages (terms of service, additional terms, legal notices and privacy policy) are downloaded from google.com with no checksum. They are installed only as license files."
+  ],
+  "install_note": "The launcher is called google-earth-pro.\n\nOn Wayland, change the Exec line of the .desktop file to:\n\nExec=env -u QT_QPA_PLATFORMTHEME -u QT_QPA_PLATFORM /opt/google/earth/pro/google-earth-pro %f\n\nIf the graphics look corrupted, delete the cache:\n\nrm -r ~/.googleearth/Cache/",
+  "tags": [
+    "maps",
+    "proprietary"
+  ],
+  "links": [
+    {
+      "label": "Google Earth",
+      "url": "https://www.google.com/earth/"
+    }
+  ]
+}

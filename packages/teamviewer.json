@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "display_name": "TeamViewer",
+  "description": "TeamViewer's remote support and meeting client, unpacked from TeamViewer's own .deb. It installs a system daemon, teamviewerd.",
+  "note": "Proprietary software.",
+  "warnings": [
+    "Remote-control software: only share your session ID and password with people you trust.",
+    "While the package is being built, it runs a script from inside TeamViewer's download (teamviewer_setup checklibs) to check libraries.",
+    "If the install fails, remove the previous major version of TeamViewer first.",
+    "Removing the package also deletes /opt/teamviewer."
+  ],
+  "install_note": "The daemon must be running for TeamViewer to work. Enable it with:\n\nsudo systemctl enable teamviewerd",
+  "tags": [
+    "remote-access",
+    "proprietary"
+  ],
+  "links": [
+    {
+      "label": "TeamViewer for Linux",
+      "url": "https://www.teamviewer.com/en/download/portal/linux/"
+    }
+  ]
+}

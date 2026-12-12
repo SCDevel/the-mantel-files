@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "display_name": "Oracle JDK",
+  "description": "Oracle's Java Development Kit, including the runtime, the jmods, the source archive (src.zip) and menu entries for java, jconsole and jshell.",
+  "note": "Oracle's own Java, not OpenJDK. jre, jdk and jdk-doc all come from one package base (jdk), and jre and jdk conflict, so install only one of them.",
+  "warnings": [
+    "The build downloads Oracle's Java with a cookie that accepts Oracle's license for you (oraclelicense=a). Installing it means you accept that license yourself.",
+    "Conflicts with jre; the JDK already includes the runtime."
+  ],
+  "install_note": "If no Java is selected yet, the install selects this one with archlinux-java. If another is already selected, it stays; see archlinux-java help to change it.",
+  "tags": [
+    "java",
+    "development",
+    "proprietary"
+  ],
+  "links": [
+    {
+      "label": "Oracle Java",
+      "url": "https://www.oracle.com/java/"
+    }
+  ],
+  "icon": "src://java_48.png"
+}

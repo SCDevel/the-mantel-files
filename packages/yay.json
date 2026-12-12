@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "display_name": "Yay",
+  "description": "An AUR helper and pacman wrapper written in Go. It builds AUR packages from source on your machine and installs them through pacman.",
+  "note": "Mantel can use yay as its AUR helper (Settings, AUR helper).",
+  "warnings": [
+    "An AUR helper builds and installs other AUR packages for you. Read each PKGBUILD it offers to show before you agree."
+  ],
+  "install_note": "sudo or doas is used to get the privileges the install needs; install one of them if you don't have it.",
+  "tags": [
+    "aur-helper",
+    "cli",
+    "go"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Jguer/yay"
+    }
+  ]
+}

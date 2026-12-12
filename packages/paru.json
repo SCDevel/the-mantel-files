@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "display_name": "Paru",
+  "description": "An AUR helper written in Rust. It builds AUR packages from source on your machine and installs them through pacman. The package installs /etc/paru.conf and keeps your changes to it on upgrades.",
+  "note": "Mantel can use paru as its AUR helper (Settings, AUR helper).",
+  "warnings": [
+    "An AUR helper builds and installs other AUR packages for you. Read each PKGBUILD it offers to show before you agree.",
+    "Besides the source tarball, the build downloads Rust crates from the network (cargo fetch --locked)."
+  ],
+  "install_note": "Optional packages: bat (colored PKGBUILD printing) and devtools (building in a chroot and downloading PKGBUILDs).",
+  "tags": [
+    "aur-helper",
+    "cli",
+    "rust"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/morganamilo/paru"
+    }
+  ]
+}

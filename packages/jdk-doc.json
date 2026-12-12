@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "display_name": "Oracle JDK documentation",
+  "description": "Oracle's Java SE documentation, installed under /usr/share/doc/java-jdk. It is the same on every architecture.",
+  "note": "Built from the jdk package base, so it is updated together with jre and jdk.",
+  "warnings": [
+    "The build downloads Oracle's Java with a cookie that accepts Oracle's license for you (oraclelicense=a). Installing it means you accept that license yourself."
+  ],
+  "tags": [
+    "java",
+    "documentation"
+  ],
+  "links": [
+    {
+      "label": "Oracle Java",
+      "url": "https://www.oracle.com/java/"
+    }
+  ],
+  "icon": "src://java_48.png"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "display_name": "VirtualBox Extension Pack",
+  "description": "Oracle's extension pack for VirtualBox, installed under /usr/lib/virtualbox/ExtensionPacks.",
+  "note": "It depends on the virtualbox package at exactly the same version, so update the two together. rdesktop is an optional client for connecting to VMs over RDP.",
+  "warnings": [
+    "Licensed under Oracle's PUEL (Personal Use and Evaluation License), which covers personal use and evaluation only."
+  ],
+  "tags": [
+    "virtualization",
+    "proprietary"
+  ],
+  "links": [
+    {
+      "label": "VirtualBox",
+      "url": "https://www.virtualbox.org"
+    }
+  ]
+}

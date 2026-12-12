@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "display_name": "Visual Studio Code",
+  "description": "Microsoft's Visual Studio Code, unpacked from Microsoft's own Linux .deb. It provides code and vscode.",
+  "note": "This is Microsoft's build under a commercial license, unlike the open-source code package it conflicts with.",
+  "warnings": [
+    "Conflicts with the code package: installing this one removes it."
+  ],
+  "install_note": "Put custom flags in ~/.config/code-flags.conf.\n\nOptional packages: icu69 (Live Share), org.freedesktop.secrets (settings sync), bubblewrap and socat (agent host sandboxing), libdbusmenu-glib (KDE global menu).",
+  "tags": [
+    "editor",
+    "ide",
+    "proprietary"
+  ],
+  "links": [
+    {
+      "label": "Visual Studio Code",
+      "url": "https://code.visualstudio.com"
+    }
+  ]
+}

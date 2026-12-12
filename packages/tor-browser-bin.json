@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "display_name": "Tor Browser",
+  "description": "The Tor Browser bundle from the Tor Project's archive, checked against the Tor Project's PGP signature. The package keeps the tarball under /opt/tor-browser, and the first run unpacks a copy into your home folder.",
+  "note": "The browser runs from ~/.local/opt/tor-browser, not from /opt.",
+  "warnings": [
+    "While makepkg reads the PKGBUILD, it runs curl to fetch the expected checksum from archive.torproject.org.",
+    "After an upgrade, the copy in your home folder is replaced only the next time you start tor-browser as your normal user.",
+    "The tor-browser command has an --update option that downloads this package's AUR snapshot and runs makepkg -si, outside of Mantel.",
+    "Removing the package leaves the copy in your home folder."
+  ],
+  "install_note": "Start it as your normal user with:\n\ntor-browser\n\nThe first run extracts the browser into ~/.local/opt/tor-browser. To delete that copy later, run tor-browser --erase (or rm -rf ~/.local/opt/tor-browser).",
+  "tags": [
+    "browser",
+    "privacy"
+  ],
+  "links": [
+    {
+      "label": "Tor Project",
+      "url": "https://www.torproject.org"
+    }
+  ],
+  "icon": "src://tor-browser.png"
+}

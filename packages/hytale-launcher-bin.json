@@ -13,8 +13,7 @@
   "links": [
     { "label": "Hytale", "url": "https://hytale.com" },
     { "label": "EULA", "url": "https://hytale.com/eula" },
-    { "label": "Terms of service", "url": "https://hytale.com/terms-of-service" },
-    { "label": "AUR page", "url": "https://aur.archlinux.org/packages/hytale-launcher-bin" }
+    { "label": "Terms of service", "url": "https://hytale.com/terms-of-service" }
   ],
   "icon": "src://com.hypixel.HytaleLauncher.png"
 }

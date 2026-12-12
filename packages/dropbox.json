@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "display_name": "Dropbox",
+  "description": "The Dropbox desktop client for Linux, installed under /opt/dropbox with a dropbox command. It adds a systemd user service and a system service template (dropbox@.service).",
+  "note": "The client is closed-source Dropbox software; its license text is installed with the package.",
+  "warnings": [
+    "The package ships both a per-user service (dropbox.service) and a system-wide template (dropbox@.service). Enable only the one you want."
+  ],
+  "install_note": "Optional packages: ufw-extras (firewall rules for Dropbox), libappindicator-gtk3 (themed tray icon on KDE and similar), and perl-file-mimeinfo and xdg-utils (opening the Dropbox folder and website).",
+  "tags": [
+    "cloud",
+    "sync",
+    "proprietary"
+  ],
+  "links": [
+    {
+      "label": "Dropbox",
+      "url": "https://www.dropbox.com"
+    }
+  ]
+}

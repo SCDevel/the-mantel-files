@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "display_name": "Android SDK (legacy tools)",
+  "description": "Google's older SDK Tools download (version 26.1.1), installed in /opt/android-sdk. It sets ANDROID_HOME and ANDROID_SDK_ROOT and adds its tools to PATH for login shells.",
+  "note": "Platform tools (adb, fastboot) come from android-sdk-platform-tools, and udev rules for phones from android-udev. Both are optional dependencies.",
+  "warnings": [
+    "This is the old SDK Tools bundle; newer Android tooling uses Google's command-line tools instead.",
+    "On x86_64 it needs lib32-gcc-libs and lib32-glibc, so the multilib repository must be enabled."
+  ],
+  "install_note": "Log out and back in, or source /etc/profile, so ANDROID_HOME and the PATH change take effect.",
+  "tags": [
+    "android",
+    "sdk",
+    "development"
+  ],
+  "links": [
+    {
+      "label": "SDK Tools",
+      "url": "https://developer.android.com/studio/releases/sdk-tools"
+    }
+  ]
+}

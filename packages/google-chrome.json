@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "display_name": "Google Chrome",
+  "description": "Google's web browser, stable channel. The package unpacks Google's own Linux .deb for x86_64 or aarch64 and builds nothing.",
+  "note": "This is Google's own proprietary build, not Chromium.",
+  "warnings": [
+    "Proprietary software under Google's Chrome terms. The package installs the EULA with it.",
+    "The package removes Chrome's built-in daily update job (cron), so new versions arrive only when you update this package."
+  ],
+  "install_note": "The launcher is called google-chrome-stable. Put custom flags in ~/.config/chrome-flags.conf.",
+  "tags": [
+    "browser",
+    "proprietary"
+  ],
+  "links": [
+    {
+      "label": "Google Chrome",
+      "url": "https://www.google.com/chrome"
+    }
+  ]
+}

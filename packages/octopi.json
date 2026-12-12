@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "display_name": "Octopi",
+  "description": "A graphical frontend for pacman, written with Qt. It is built from source, together with a helper library (alpm_octopi_utils) taken from GitHub at a fixed commit.",
+  "note": "AUR support is optional: pacaur, paru, pikaur, trizen or yay can be installed next to it.",
+  "warnings": [
+    "Depends on qt-sudo, which is itself an AUR package, so that has to be built and installed too."
+  ],
+  "tags": [
+    "gui",
+    "pacman",
+    "qt"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/aarnt/octopi"
+    }
+  ]
+}

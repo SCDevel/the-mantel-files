@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "display_name": "Microsoft Core Fonts",
+  "description": "Microsoft's core TrueType fonts: Andale Mono, Arial, Arial Black, Comic Sans MS, Courier New, Georgia, Impact, Times New Roman, Trebuchet MS, Verdana and Webdings. They are downloaded from the corefonts project on SourceForge.",
+  "note": "The fonts are under Microsoft's license; the package installs the license text with them. It provides ttf-font, so it can satisfy other packages' font dependency.",
+  "warnings": [
+    "The fonts are proprietary Microsoft software, downloaded from a third-party SourceForge project rather than from Microsoft. The downloads are checked against fixed SHA-256 sums."
+  ],
+  "tags": [
+    "fonts",
+    "proprietary"
+  ],
+  "links": [
+    {
+      "label": "corefonts project",
+      "url": "https://corefonts.sourceforge.net"
+    }
+  ]
+}

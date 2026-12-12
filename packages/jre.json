@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "display_name": "Oracle JRE",
+  "description": "Oracle's Java runtime, built from Oracle's JDK download. It provides java-runtime and java-runtime-headless.",
+  "note": "Oracle's own Java, not OpenJDK. jre, jdk and jdk-doc all come from one package base (jdk), and jre and jdk conflict, so install only one of them.",
+  "warnings": [
+    "The build downloads Oracle's Java with a cookie that accepts Oracle's license for you (oraclelicense=a). Installing it means you accept that license yourself.",
+    "Conflicts with jdk (which already includes the runtime)."
+  ],
+  "install_note": "If no Java is selected yet, the install selects this one with archlinux-java. If another is already selected, it stays; see archlinux-java help to change it.\n\nWith a non-reparenting window manager, set _JAVA_AWT_WM_NONREPARENTING=1 in /etc/profile.d/jre.sh.",
+  "tags": [
+    "java",
+    "runtime",
+    "proprietary"
+  ],
+  "links": [
+    {
+      "label": "Oracle Java",
+      "url": "https://www.oracle.com/java/"
+    }
+  ],
+  "icon": "src://java_48.png"
+}

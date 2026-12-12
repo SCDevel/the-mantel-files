@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "display_name": "Android SDK Platform-Tools",
+  "description": "Google's platform tools (adb and fastboot), installed in /opt/android-sdk/platform-tools and added to PATH through /etc/profile.d.",
+  "note": "It provides adb and android-tools, and conflicts with the adb package, so the two can't be installed together.",
+  "warnings": [
+    "Includes a systemd service, adb.service, that runs the adb server as root. The package doesn't enable it."
+  ],
+  "install_note": "Log out and back in, or source /etc/profile, so adb and fastboot are on your PATH.",
+  "tags": [
+    "android",
+    "adb",
+    "development"
+  ],
+  "links": [
+    {
+      "label": "Platform-Tools",
+      "url": "https://developer.android.com/tools/releases/platform-tools"
+    }
+  ]
+}
