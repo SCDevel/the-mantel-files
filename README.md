@@ -23,7 +23,7 @@ Every field is optional.
 | --- | --- | --- |
 | `schema` | Format version, `1` | |
 | `display_name` | Shown beside the real package name | 80 characters |
-| `description` | Replaces the package description | 500 |
+| `description` | Extended description, shown below the package's own | 500 |
 | `note` | Community note | 2000 |
 | `warnings` | List of warnings | 10 × 500 |
 | `install_note` | Installation note | 2000 |
@@ -84,6 +84,12 @@ always work. For split packages, add entries by package name:
 ```
 
 A top-level `display_name` applies only to the package named like the base.
+
+## Contributing
+
+Want to add or fix a package? The [contributing guide](CONTRIBUTING.md)
+explains how to create and maintain these files. A link to a package's own
+AUR page isn't needed.
 
 ## Themes
 
